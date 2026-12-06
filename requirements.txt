@@ -1,0 +1,14 @@
+
+streamlit
+openai
+langchain
+langchain-community
+langchain-chroma
+langchain-text-splitters
+langchain-huggingface
+chromadb
+sentence-transformers
+pandas
+pydantic
+python-dotenv
+pypdf

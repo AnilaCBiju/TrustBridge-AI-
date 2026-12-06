@@ -1,0 +1,39 @@
+
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# Raw and processed datasets
+Data/
+data/
+
+# Generated vector database
+vectorstore/
+
+# Generated ML models
+models/
+
+# Customer support ticket records
+tickets/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
