@@ -449,8 +449,4 @@ GitHub: https://github.com/AnilaCBiju
 
 ---
 
-<<<<<<< HEAD
-*Bridging intelligent automation with responsible AI and human oversight.*
-=======
-*Bridging intelligent automation with responsible AI and human oversight.*
->>>>>>> eb3d6383ab8460e8d73d3ab92d7e07c03e806948
+
