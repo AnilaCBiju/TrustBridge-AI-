@@ -432,6 +432,25 @@ Independent AI Project
 
 GitHub: https://github.com/AnilaCBiju
 
+## Application Screenshots
+
+### Intelligent Customer Support
+![Chatbot](screenshots/Chatbot.png)
+
+### AI Safety and Guardrails
+![Guardrails](screenshots/guardrails.png)
+
+### Human Escalation
+![Escalation](screenshots/escalation.png)
+
+### Support Analytics Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+
 ---
 
+<<<<<<< HEAD
 *Bridging intelligent automation with responsible AI and human oversight.*
+=======
+*Bridging intelligent automation with responsible AI and human oversight.*
+>>>>>>> eb3d6383ab8460e8d73d3ab92d7e07c03e806948
