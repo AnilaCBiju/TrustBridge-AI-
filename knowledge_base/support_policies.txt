@@ -1,0 +1,185 @@
+
+SMARTSHOP CUSTOMER SUPPORT KNOWLEDGE BASE
+Version: 1.0
+Purpose: SmartSupport AI Demonstration
+Note: All policies are fictional and created for demonstration purposes.
+
+SECTION 1: ACCOUNT MANAGEMENT
+
+Create Account:
+Customers can create an account by visiting the website,
+selecting Register, and providing their name, email address,
+and password. Email verification is required.
+
+Delete Account:
+Customers can request account deletion through Account
+Settings. Account deletion requests are processed within
+7 business days.
+
+Edit Account:
+Customers can update their name, phone number, and address
+through the Profile Settings page.
+
+Switch Account:
+Customers can log out of their current account and log in
+using another registered email address.
+
+Recover Password:
+Customers can reset their password by selecting Forgot
+Password on the login page. A password reset link will be
+sent to their registered email address.
+
+Registration Problems:
+Customers experiencing registration issues should verify
+their email address and check whether an account already
+exists. Unresolved issues should be escalated to support.
+
+
+SECTION 2: ORDER MANAGEMENT
+
+Place Order:
+Customers can add products to their cart, provide a shipping
+address, select a payment method, and confirm the order.
+
+Cancel Order:
+Orders can be cancelled before they are shipped.
+Once shipped, customers must follow the return process.
+
+Change Order:
+Customers can modify an order within 2 hours of placing it,
+provided the order has not been processed.
+
+Track Order:
+Customers can track their orders through the My Orders
+section using their order ID.
+
+
+SECTION 3: PAYMENT POLICIES
+
+Payment Methods:
+SmartShop accepts credit cards, debit cards, UPI,
+net banking, and digital wallets.
+
+Payment Issues:
+If a payment fails but money is deducted, customers should
+wait 3 to 5 business days for an automatic reversal.
+If the amount is not returned, the issue should be
+escalated to the payment support team.
+
+Security:
+Customer support must never request passwords, OTPs,
+CVV numbers, or complete credit card details.
+
+
+SECTION 4: REFUND POLICIES
+
+Refund Eligibility:
+Customers can request a refund for eligible products
+within 14 days of delivery. Products must be unused
+and returned in their original condition.
+
+Get Refund:
+Customers can request a refund through My Orders by
+selecting the product and choosing Request Refund.
+
+Refund Processing:
+Approved refunds are processed within 5 to 7 business days
+and returned to the original payment method.
+
+Track Refund:
+Customers can check refund status through the Refund
+Status section under My Orders.
+
+Refund Exceptions:
+Damaged, incorrect, or defective products should be
+reported to customer support for review.
+
+
+SECTION 5: SHIPPING AND DELIVERY
+
+Delivery Options:
+SmartShop provides standard and express delivery.
+
+Delivery Period:
+Standard delivery takes 3 to 5 business days.
+Express delivery takes 1 to 2 business days.
+
+Change Shipping Address:
+Customers can change the shipping address before
+the order is dispatched.
+
+Set Up Shipping Address:
+Customers can add a new shipping address through
+Account Settings or during checkout.
+
+Delayed Delivery:
+If an order exceeds its estimated delivery date,
+customers should contact the support team.
+
+
+SECTION 6: INVOICE MANAGEMENT
+
+Get Invoice:
+Customers can download an invoice from My Orders
+after the order is confirmed.
+
+Check Invoices:
+Previous invoices are available in the Order History
+section of the customer account.
+
+
+SECTION 7: CANCELLATION FEES
+
+Cancellation Fee:
+Orders cancelled before shipment do not incur
+a cancellation fee.
+
+Return shipping charges may apply after dispatch,
+depending on the reason for return.
+
+
+SECTION 8: CUSTOMER FEEDBACK
+
+Complaint:
+Customers can submit complaints through the support portal.
+Complaints are reviewed within 24 to 48 hours.
+
+Review:
+Customers can submit product reviews after completing
+a purchase.
+
+
+SECTION 9: NEWSLETTER
+
+Newsletter Subscription:
+Customers can subscribe or unsubscribe from newsletters
+through Account Settings or the unsubscribe link
+provided in marketing emails.
+
+
+SECTION 10: HUMAN SUPPORT AND ESCALATION
+
+Contact Customer Service:
+Customers can contact support through the website
+support portal.
+
+Support Hours:
+Monday to Saturday, 9 AM to 6 PM IST.
+
+Human Agent:
+Customers requesting a human agent should be
+directed to the human support team.
+
+Mandatory Escalation:
+The following situations require human review:
+
+- Suspected fraudulent transactions.
+- Unauthorized account access.
+- Unresolved payment disputes.
+- Refunds exceeding the stated processing period.
+- Legal complaints.
+- Explicit requests for human assistance.
+- Questions that cannot be answered using available policies.
+
+The AI assistant must not invent policies, guarantee refunds,
+or claim to perform account or financial transactions.
